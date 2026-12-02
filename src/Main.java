@@ -13,7 +13,6 @@ public static void main(String[] args) {
         System.out.print("Vilken växt vill du ha info om?: ");
         String input = scanner.nextLine();
 
-        // Polymorfism: Samma anrop, olika beteende.
         Plant response = hotel.findByName(input);
 
         if (response == null) {
