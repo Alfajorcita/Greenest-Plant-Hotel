@@ -1,4 +1,4 @@
-public interface LiquidRequirement { //Interface
+public interface LiquidRequirement { 
     double calculateLiquid();
 }
 
