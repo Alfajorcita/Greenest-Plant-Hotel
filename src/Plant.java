@@ -1,5 +1,5 @@
 public abstract class Plant implements LiquidRequirement {
-    //inkapsling
+  
     private String name;
     private double height;
 
